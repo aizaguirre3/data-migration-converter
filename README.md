@@ -1,6 +1,6 @@
 # Data Migration Converter
 
-[![CI](https://github.com/USER/data-migration-converter/actions/workflows/ci.yml/badge.svg)](https://github.com/USER/data-migration-converter/actions/workflows/ci.yml)
+[![CI](https://github.com/aizaguirre3/data-migration-converter/actions/workflows/ci.yml/badge.svg)](https://github.com/aizaguirre3/data-migration-converter/actions/workflows/ci.yml)
 
 A small toolkit for the unglamorous middle of every data migration: load a messy file, remap it to a clean schema, validate it against rules, and produce a report a stakeholder can actually read.
 
@@ -13,7 +13,7 @@ Real migrations rarely fail at the database layer — they fail because somebody
 ## Quickstart
 
 ```bash
-git clone https://github.com/USER/data-migration-converter.git
+git clone https://github.com/aizaguirre3/data-migration-converter.git
 cd data-migration-converter
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
