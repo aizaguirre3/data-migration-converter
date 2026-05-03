@@ -1,0 +1,6 @@
+FirstName,LastName,EmailAddr,PhoneNumber,Status,DateOfBirth
+  Alice  ,Smith,alice@example.com,(555) 123-4567,active,12/31/1990
+Bob ,Jones,bob.jones@WORK.COM,+1 800-555-0199,active,03/15/1985
+,Doe,not-an-email,abc,pending,2020-13-40
+Carol,Lee,carol@example.com,555-0100,inactive,01/01/2000
+David,Kim,david@kim.io,(212) 555-9999,unknown,07/04/1976

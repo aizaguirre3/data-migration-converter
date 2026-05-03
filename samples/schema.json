@@ -1,0 +1,8 @@
+{
+  "first_name": {"source": "FirstName", "transform": "strip"},
+  "last_name":  {"source": "LastName",  "transform": "strip"},
+  "email":      {"source": "EmailAddr", "transform": "lower"},
+  "phone":      {"source": "PhoneNumber", "transform": "phone_clean"},
+  "status":     {"source": "Status", "transform": "upper"},
+  "dob":        {"source": "DateOfBirth", "transform": "date_iso"}
+}

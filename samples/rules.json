@@ -1,0 +1,9 @@
+[
+  {"column": "first_name", "rule": "required"},
+  {"column": "last_name",  "rule": "required"},
+  {"column": "email",      "rule": "email"},
+  {"column": "phone",      "rule": "phone"},
+  {"column": "dob",        "rule": "date"},
+  {"column": "status",     "rule": "allowed_values", "values": ["ACTIVE", "INACTIVE", "PENDING"]},
+  {"column": "first_name", "rule": "max_length", "max": 50}
+]
