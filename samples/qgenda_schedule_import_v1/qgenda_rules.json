@@ -1,0 +1,10 @@
+[
+  {"column": "npi",             "rule": "required"},
+  {"column": "npi",             "rule": "max_length", "max": 10},
+  {"column": "provider_name",   "rule": "required"},
+  {"column": "credentials",     "rule": "allowed_values", "values": ["MD", "DO", "NP", "PA", "DPM", "DDS"]},
+  {"column": "department_code", "rule": "required"},
+  {"column": "shift_date",      "rule": "date"},
+  {"column": "shift_type",      "rule": "allowed_values", "values": ["DAY", "EVENING", "NIGHT", "CALL"]},
+  {"column": "location_code",   "rule": "required"}
+]

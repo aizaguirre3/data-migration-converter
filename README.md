@@ -51,9 +51,13 @@ data_migration/
 └── reporter.py    # console summary + multi-sheet Excel report
 ```
 
-**Built-in transforms:** `strip`, `upper`, `lower`, `title`, `phone_clean`, `date_iso`, `to_int`.
+**Built-in transforms:** `strip`, `upper`, `lower`, `title`, `phone_clean`, `date_iso`, `to_int`, `yn_to_bool`. Transforms can be chained: `"transform": ["strip", "upper"]`.
 
 **Built-in validation rules:** `required`, `email`, `phone`, `date`, `allowed_values`, `max_length`.
+
+## Healthcare scheduling example: QGenda-flavored import
+
+A realistic domain sample lives at [`samples/qgenda_schedule_import_v1/`](samples/qgenda_schedule_import_v1/) — modeled after a [QGenda](https://www.qgenda.com)-style provider schedule export with NPIs, departments, shift types, and on-call rotations. It exercises chained transforms, the `yn_to_bool` boolean coercion, mixed-format date parsing, and domain-specific validation (allowed shift types, NPI length). See the [folder README](samples/qgenda_schedule_import_v1/README.md) for the full walkthrough.
 
 ## Schema format
 
@@ -90,8 +94,9 @@ data-migration-converter/
 ├── data_migration/        # core library
 ├── cli/                   # Click CLI
 ├── streamlit_app/         # Streamlit UI
-├── tests/                 # 31 unit tests
+├── tests/                 # 35 unit tests
 ├── samples/               # example CSV + schema.json + rules.json
+│   └── qgenda_schedule_import_v1/  # healthcare scheduling sample
 ├── .github/workflows/     # CI: pytest on Python 3.11 and 3.12
 ├── conftest.py
 ├── requirements.txt

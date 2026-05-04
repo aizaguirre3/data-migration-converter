@@ -1,0 +1,14 @@
+ProviderNPI,ProviderName,Credentials,DeptCode,DeptName,ShiftDate,ShiftStart,ShiftEnd,ShiftType,OnCall,LocationCode,Notes
+1245678901,"CHEN, SARAH J",MD,CARD,Cardiology,2025-11-15,07:00,19:00,DAY,N,HOSP01,Telemetry
+123-456-7890,"PATEL, JAMES",MD,card,  Cardiology ,11/16/2025,19:00,07:00,night,N,HOSP01,
+1098765432,"KIM, LINDA  ",DO,PEDS,Pediatrics,15-Nov-2025,08:00,17:00,Day,N,CLIN03,Well-child clinic
+1567894123,"WONG, BRIAN",MD,ORTHO,"  Orthopedics",2025-11-17,00:00,00:00,CALL,Y,HOSP01,Trauma backup
+1234567890,"ROSS, MICHAEL",MD,MH,Mental Health,11/18/2025,09:00,17:00,day,N,CLIN02,Group therapy
+1876543210,"DIAZ, ROBERT",MD,CARD,Cardiology,18-Nov-2025,07:00,19:00,DAY,n,HOSP01,
+1432109876,"KHAN, AISHA",MD,MH,Mental Health,2025-11-19,12:00,00:00,evening,N,CLIN02,Late shift
+1654321098,"LEE, SUSAN",MD,DERM,Dermatology,11/20/2025,08:00,16:00,DAY,N,CLIN03,
+1789012345,"SANTOS, MARIA",MD,ENDO,Endocrinology,21-Nov-2025,09:00,17:00,Day,n,CLIN03,Diabetes clinic
+1890123456,"PARK, DANIEL",MD,IM,Internal Medicine,2025-11-22,00:00,00:00,call,Y,HOSP01,Weekend on-call
+1098374651,"BROWN, OLIVIA",MD,IM,Internal Medicine,11/23/2025,07:00,19:00,BACKUP,Y,HOSP01,Float pool
+1357913579,"GARCIA, MARIA",NP,FM,Family Medicine,bad-date,08:00,17:00,DAY,N,CLIN01,
+,"WALLACE, HENRY",MD,PEDS,Pediatrics,2025-11-24,08:00,17:00,DAY,N,CLIN03,Missing NPI for new hire

@@ -1,0 +1,14 @@
+{
+  "npi":             {"source": "ProviderNPI",  "transform": "phone_clean"},
+  "provider_name":   {"source": "ProviderName", "transform": "strip"},
+  "credentials":     {"source": "Credentials",  "transform": ["strip", "upper"]},
+  "department_code": {"source": "DeptCode",     "transform": ["strip", "upper"]},
+  "department_name": {"source": "DeptName",     "transform": ["strip", "title"]},
+  "shift_date":      {"source": "ShiftDate",    "transform": "date_iso"},
+  "shift_start":     {"source": "ShiftStart",   "transform": "strip"},
+  "shift_end":       {"source": "ShiftEnd",     "transform": "strip"},
+  "shift_type":      {"source": "ShiftType",    "transform": ["strip", "upper"]},
+  "on_call":         {"source": "OnCall",       "transform": "yn_to_bool"},
+  "location_code":   {"source": "LocationCode", "transform": ["strip", "upper"]},
+  "notes":           {"source": "Notes",        "transform": "strip", "default": ""}
+}

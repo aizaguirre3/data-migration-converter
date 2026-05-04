@@ -60,5 +60,27 @@ def test_unknown_transform_raises():
         apply_schema(df, {"x": {"source": "x", "transform": "no_such_transform"}})
 
 
-def test_list_transforms_has_seven():
-    assert len(list_transforms()) == 7
+def test_list_transforms_includes_all():
+    expected = {
+        "strip", "upper", "lower", "title",
+        "phone_clean", "date_iso", "to_int", "yn_to_bool",
+    }
+    assert expected.issubset(set(list_transforms()))
+
+
+def test_yn_to_bool_transform():
+    df = pd.DataFrame({"on_call": ["Y", "n", "yes", "0", "true", "FALSE"]})
+    out = apply_schema(df, {"on_call": {"source": "on_call", "transform": "yn_to_bool"}})
+    assert out["on_call"].tolist() == [True, False, True, False, True, False]
+
+
+def test_chained_transforms_apply_in_order():
+    df = pd.DataFrame({"code": ["  card  ", " ORTHO", "peds "]})
+    out = apply_schema(df, {"code": {"source": "code", "transform": ["strip", "upper"]}})
+    assert out["code"].tolist() == ["CARD", "ORTHO", "PEDS"]
+
+
+def test_chained_transforms_validate_each_step():
+    df = pd.DataFrame({"x": ["abc"]})
+    with pytest.raises(TransformError):
+        apply_schema(df, {"x": {"source": "x", "transform": ["strip", "no_such"]}})
